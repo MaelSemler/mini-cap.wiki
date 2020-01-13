@@ -21,15 +21,15 @@ Discussed:<br/>
 TBD.<br/>
 
 
-## Sprint 2 (Feb 10 - Mar 1)##
+## Sprint 2 (Feb 10 - Mar 1)
 
 ********Date of Meeting********<br/>
 
 
-## Sprint 3 (Mar 2 - Mar 22)##
+## Sprint 3 (Mar 2 - Mar 22)
 
 ********Date of Meeting********<br/>
 
-## Sprint 4 (Mar 23 - Apr 12)##
+## Sprint 4 (Mar 23 - Apr 12)
 
 ********Date of Meeting********<br/>
