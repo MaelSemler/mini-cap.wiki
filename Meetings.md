@@ -6,19 +6,19 @@
 
 Meeting Duration: 30 minutes.<br/>
 Type: With product owner.<br/>
-Note: TBD.
+Location: EV3.123
 
-Discussed:<br/>
-TBD.<br/>
+Discussion summary:<br/>
+https://drive.google.com/file/d/1DzFRrlPePqMG0E9yTeivJu-U8HWYoqEH/view?usp=sharing<br/>
 
 <br/>********Jan 16********
 
 Meeting Duration: TBD<br/>
 Type: Group meeting.<br/>
-Note: TBD.<br/>
+Location: LB 583<br/>
 
-Discussed:<br/>
-TBD.<br/>
+Discussion Summary:<br/>
+https://docs.google.com/document/d/1riRLnvOeXb_8Dc3XKa26h16bO5PSAam42oGdYVVwPYY/edit?usp=sharing<br/>
 
 
 ## Sprint 2 (Feb 10 - Mar 1)
