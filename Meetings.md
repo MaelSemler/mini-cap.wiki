@@ -13,7 +13,7 @@ https://drive.google.com/file/d/1DzFRrlPePqMG0E9yTeivJu-U8HWYoqEH/view?usp=shari
 
 <br/>********Jan 16********
 
-Meeting Duration: TBD<br/>
+Meeting Duration: 1 hour<br/>
 Type: Group meeting.<br/>
 Location: LB 583<br/>
 
