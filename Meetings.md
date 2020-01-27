@@ -20,6 +20,14 @@ Location: LB 583<br/>
 Discussion Summary:<br/>
 https://docs.google.com/document/d/1riRLnvOeXb_8Dc3XKa26h16bO5PSAam42oGdYVVwPYY/edit?usp=sharing<br/>
 
+<br/>********Jan 23********
+
+Meeting Duration: 45 minutes<br/>
+Type: Group meeting.<br/>
+Location: LB 583<br/>
+
+Discussion Summary:<br/>
+https://docs.google.com/document/d/1X19xaYMCOsDw_a0ks6towXFoni5XT1-Kx71mHz0irsY/edit<br/>
 
 ## Sprint 2 (Feb 10 - Mar 1)
 
