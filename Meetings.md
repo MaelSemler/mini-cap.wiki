@@ -38,10 +38,25 @@ Location: LB 583<br/>
 Discussion Summary:<br/>
 https://docs.google.com/document/d/1cb0cdV6QLshtSaDmF7YoT4YBnRq8PC2avOc0-xnzueM/edit
 
+<br/>********Feb 6********
+
+Meeting Duration: 1 hour 15 minutes.<br/>
+Type: Group meeting.<br/>
+Location: LB 518<br/>
+
+Discussion Summary:<br/>
+https://docs.google.com/document/d/1tGJgLqvnFbAgDsfX1KFi1FlEinz2KgrO880NNrW2SCg/edit#heading=h.du7p6cp7c4ri
+
 ## Sprint 2 (Feb 10 - Mar 1)
 
-********Date of Meeting********<br/>
+********Feb 10********<br/>
 
+Meeting Duration: 30 minutes.<br/>
+Type: With product owner.<br/>
+Location: EV3.123
+
+Discussion summary:<br/>
+https://docs.google.com/document/d/1oKsCtrXRZjYIuhic1C9vHHJT461_bEFy6d6PHdIxHRc/edit
 
 ## Sprint 3 (Mar 2 - Mar 22)
 
