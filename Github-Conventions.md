@@ -21,6 +21,7 @@ If assigned a pull request
 * Make sure feature passes all acceptance criteria
 * Make sure all the system tests and unit tests pass 
 * Comment concerning any necessary changes that need to be created.
+
 If a bug is found in another's code 
 * Please create a comment describing that a bug has been found. 
 * Please create a DEF issue (protocol in Zenhub Convention section) and assign the team member who was responsible for the feature the bug was found in. 
