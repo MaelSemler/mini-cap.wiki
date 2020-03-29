@@ -88,7 +88,7 @@ https://drive.google.com/open?id=1fljFL6KfacXaj_Y3AkEb6DFTa-u_aKhlfvAeQaT9DIE
 **Mar 5**
 
 Meeting duration: 1h\
-Type: Team meeting
+Type: Team meeting\
 Location: LB-583
 
 Discussion summary:\
@@ -97,7 +97,7 @@ https://drive.google.com/open?id=1D5WyeokgoRDNEthwxhYikyDBi37h0-Pwla-OoWC-G-s
 **Mar 12**
 
 Meeting duration: 2h\
-Type: Team meeting
+Type: Team meeting\
 Location: LB-583
 
 Discussion summary:\
