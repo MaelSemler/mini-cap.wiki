@@ -1,4 +1,4 @@
-# Team Meetings
+# Meetings
 
 ## Sprint 1 (Jan 13 - Feb 9)<br/>
 
