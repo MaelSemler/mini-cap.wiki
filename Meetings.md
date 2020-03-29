@@ -58,10 +58,91 @@ Location: EV3.123
 Discussion summary:<br/>
 https://docs.google.com/document/d/1oKsCtrXRZjYIuhic1C9vHHJT461_bEFy6d6PHdIxHRc/edit
 
-## Sprint 3 (Mar 2 - Mar 22)
+**Feb 13**
+
+Meeting duration: 1.5h\
+Type: Team meeting\
+Location: LB-583
+
+Discussion summary:\
+https://drive.google.com/open?id=1mT0BkgBow2iyMIL1WNH4bCmkSgmrwEShmWrL0dVqSJg
+
+**Feb 19**
+
+Meeting duration: 0.5h\
+Type: Meeting with professor\
+Location: EV-3.101
+
+Discussion summary:\
+https://drive.google.com/open?id=1N0ofzILoKkzwNPzJIw3CbktwLbxnA8wlA9fRQrMwJTY
+
+**Feb 20**
+
+Meeting duration: 1.5h\
+Type: Team meeting\
+Location: LB-583
+
+Discussion summary:\
+https://drive.google.com/open?id=1fljFL6KfacXaj_Y3AkEb6DFTa-u_aKhlfvAeQaT9DIE
+
+**Mar 5**
+
+Meeting duration: 1h\
+Type: Team meeting
+Location: LB-583
+
+Discussion summary:\
+https://drive.google.com/open?id=1D5WyeokgoRDNEthwxhYikyDBi37h0-Pwla-OoWC-G-s
+
+**Mar 12**
+
+Meeting duration: 2h\
+Type: Team meeting
+Location: LB-583
+
+Discussion summary:\
+https://drive.google.com/open?id=1ZwVFzXp3c4BQ909nUfM3sbsS-9sX6E6aZ_6xQlPfsWg
+
+**Mar 17**
+
+Meeting duration: 1h\
+Type: Team meeting\
+Location: Remote
+
+Discussion summary:\
+https://drive.google.com/open?id=1h2l14L5AYBTzYzUEFaJLNZ5rZ_m3If5NN6b2ijWv224
+
+**Mar 22**
+
+Meeting duration: 1h\
+Type: Team meeting\
+Location: Remote
+
+Discussion summary:\
+https://drive.google.com/open?id=1FbOT8UhO-e6dhOv4nTf3WJMHpHdEEP0MhuG8BKdW32w
+
+**Mar 26**
+
+Meeting duration: 1h\
+Type: Team meeting\
+Location: Remote
+
+Discussion summary:\
+https://drive.google.com/open?id=1D8Cw0sajseOACgdQWNiw_dkLjK3aMiWAjGkhHOXJ748
+
+**Mar 29**
+
+Meeting duration: 1h\
+Type: Team meeting\
+Location: Remote
+
+Discussion summary:\
+https://drive.google.com/open?id=1bwUqEXedwJGjGXFtc3RNHGagEx3QD3WAs8cg69783UE
+
+## Sprint 3 (Mar 2 - Mar 30)
 
 ********Date of Meeting********<br/>
 
-## Sprint 4 (Mar 23 - Apr 12)
+## Sprint 4 (Mar 30 - Apr 12)
 
 ********Date of Meeting********<br/>
