@@ -85,6 +85,8 @@ Location: LB-583
 Discussion summary:\
 https://drive.google.com/open?id=1fljFL6KfacXaj_Y3AkEb6DFTa-u_aKhlfvAeQaT9DIE
 
+## Sprint 3 (Mar 2 - Mar 30)
+
 **Mar 5**
 
 Meeting duration: 1h\
@@ -139,9 +141,14 @@ Location: Remote
 Discussion summary:\
 https://drive.google.com/open?id=1bwUqEXedwJGjGXFtc3RNHGagEx3QD3WAs8cg69783UE
 
-## Sprint 3 (Mar 2 - Mar 30)
+**Mar 30**
 
-********Date of Meeting********<br/>
+Meeting duration: 1h\
+Type: Team meeting\
+Location: Remote
+
+Discussion summary:\
+https://drive.google.com/open?id=1FmVTtvtrkkkOo1wvVFx2LSydmFNqUYLUzJuKwqIXmm0
 
 ## Sprint 4 (Mar 30 - Apr 12)
 
