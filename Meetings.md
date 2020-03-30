@@ -150,6 +150,6 @@ Location: Remote
 Discussion summary:\
 https://drive.google.com/open?id=1FmVTtvtrkkkOo1wvVFx2LSydmFNqUYLUzJuKwqIXmm0
 
-## Sprint 4 (Mar 30 - Apr 12)
+## Sprint 4 (Mar 31 - Apr 12)
 
 ********Date of Meeting********<br/>
