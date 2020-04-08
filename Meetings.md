@@ -152,4 +152,30 @@ https://drive.google.com/open?id=1FmVTtvtrkkkOo1wvVFx2LSydmFNqUYLUzJuKwqIXmm0
 
 ## Sprint 4 (Mar 31 - Apr 12)
 
-********Date of Meeting********<br/>
+**Apr 1**
+
+Meeting duration: 0.5h\
+Type: Teacher meeting\
+Location: Remote
+
+Discussion summary:\
+https://drive.google.com/open?id=19cRc8_rNoOlq_Wy3be8mmCBlaKlJi3_T_vGze0U_B3I
+
+**Apr 2**
+
+Meeting duration: 1h\
+Type: Team meeting\
+Location: Remote
+
+Discussion summary:\
+https://drive.google.com/open?id=137jBGr--M0mhEhWkjkfIO8jhs22M1t9kgo4iRrIMXto
+
+**Apr 8**
+
+Meeting duration: 1h\
+Type: Team meeting\
+Location: Remote
+
+Discussion summary:\
+https://drive.google.com/open?id=1mBCpGi1FN6pVSMMQAkQQ8CLZnG_wnrlpnGesV7vKwIc
+
