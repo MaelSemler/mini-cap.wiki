@@ -150,7 +150,7 @@ Location: Remote
 Discussion summary:\
 https://drive.google.com/open?id=1FmVTtvtrkkkOo1wvVFx2LSydmFNqUYLUzJuKwqIXmm0
 
-## Sprint 4 (Mar 31 - Apr 12)
+## Sprint 4 (Mar 31 - Apr 19)
 
 **Apr 1**
 
@@ -179,3 +179,20 @@ Location: Remote
 Discussion summary:\
 https://drive.google.com/open?id=1mBCpGi1FN6pVSMMQAkQQ8CLZnG_wnrlpnGesV7vKwIc
 
+**Apr 13**
+
+Meeting duration: 1h\
+Type: Team meeting\
+Location: Remote
+
+Discussion summary:\
+https://docs.google.com/document/d/1R3Nr0SxI_eZgCUeWl0ElUJ-MYJZDAataS8F3HLlvfZE/edit
+
+**Apr 17**
+
+Meeting duration: 1h\
+Type: Team meeting\
+Location: Remote
+
+Discussion summary:\
+https://docs.google.com/document/d/1ENUjbJKgc7BNgucWm7mvjng1sA0VqZYOOZbmI_HRmoI/edit
